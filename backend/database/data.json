@@ -5,6 +5,12 @@
       "username": "avatarUser",
       "password": "pass",
       "profilePicture": "https://example.com/avatar.png"
+    },
+    {
+      "id": "88bf857d-b78d-414f-baed-e2eb1392a029",
+      "username": "khoang13",
+      "password": "1234",
+      "profilePicture": ""
     }
   ],
   "tips": [
